@@ -12,6 +12,30 @@ Technologies Used:
 
 **Splash Page**
 
+The splash page is a typical click-through page to welcome the user and begin to define the style and functionality of the app itself, in this case through the minimal design elements. The user clicks on the centered image bringing him/her to the Search page, the main navigation Activity of the Android app.
+
+**Search Page**
+
+The Search page, again has a very simple layout with one immediately visible function, to enter a search query in the test box and enact it through the Search button.
+
+The Search function is completed in the ____ by scraping the relevant data from the Snooth API.
+
+The scraping is done asynchronously by the jsonTask class so as not to affect the processes of the GUI or other parts of the application.
+* A url is constructed by the UrlMaker class which uses a base url , my API key, and the query keywords to construct a custom url for each user query.
+* Next, the getData() method is called to get an HTTP response for the device's connectivity vis a vis the url created
+* The data is packed through a BufferedStream into a StringBuilder object(StringBuilder is used for memory conservation as the contents are expected to be continuously modified).
+* The String return at the end of the StringBuilder construction is converted to json in the doInBackground() portion of the asynchronous jsonTask process.
+* The json is then parsed and added to corresponding ArrayLists
+* These arraylists are then packed in the Intent that opens the SearchResults activity
 
 
+**SearchResults**
 
+The SearchResults activity displays the results of the user query in a ListView format. The arraylists passed from the Search to the SearchResult activity are unpacked and the info passed to a ListView adapter that creates each row of the displayed ListView.
+
+At the bottom of the activity are three buttons:
+1. History button - Adds the selected(focused) wine from the listview to the user's history database. The same wine cannot be added twice. The user's history is visually accessible from the menu options on the Search Activity.
+2. Favorite button - Adds the selected(focused) wine from the listview to the user's favorites database. The same wine cannot be added twice. The user's history is visually accessible from the menu options on the Search Activity.
+3. GoTo button - Forwards the user directly to the Snooth website's entry for the specific wine which occasionally has more detailed information on the wine.
+
+History and Favorite are supported by adapters which implement SQLite storage of the wines added to their lists. The adapters provide for Create, Read, and Delete operations within the databases.
