@@ -42,3 +42,8 @@ At the bottom of the activity are three buttons:
 3. GoTo button - Forwards the user directly to the Snooth website's entry for the specific wine which occasionally has more detailed information on the wine.
 
 History and Favorite are supported by adapters which implement SQLite storage of the wines added to their lists. The adapters provide for Create, Read, and Delete operations within the databases.
+
+
+**Features I would still like to implement**
+
+One feature I would still like to implement is the ability to plot the User's favorites on GoogleMaps through the use of Android's GeoCoder class. Ideally, one would be able to see his or her favorite wines plotted cartographically which would give a nice visual representation of a user's natural tastes in wine. Through a semi-diligient cataloguing practice with the app, one would be able to check the map and see that many of their favorites come from Bordeaux, France giving them some context for future wine selection.
