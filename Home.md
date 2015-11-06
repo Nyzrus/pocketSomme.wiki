@@ -18,6 +18,8 @@ The splash page is a typical click-through page to welcome the user and begin to
 
 **Search Page**
 
+<img src="https://github.com/Nyzrus/pocketSomme/blob/master/app/src/main/res/drawable/pocketSomme_Search.png" width="150"><br>
+
 The Search page, again has a very simple layout with one immediately visible function, to enter a search query in the test box and enact it through the Search button.
 
 The Search function is completed by scraping the relevant data from the Snooth API.
@@ -32,6 +34,8 @@ The scraping is done asynchronously by the jsonTask class so as not to affect th
 
 
 **SearchResults**
+
+<img src="https://github.com/Nyzrus/pocketSomme/blob/master/app/src/main/res/drawable/pocketSomme_Results.png" width="150"><br>
 
 The SearchResults activity displays the results of the user query in a ListView format. The arraylists passed from the Search to the SearchResult activity are unpacked and the info passed to a ListView adapter that creates each row of the displayed ListView.
 
