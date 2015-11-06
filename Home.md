@@ -13,9 +13,7 @@ Technologies Used:
 **Splash Page**
 
 ![Home Page]
-<img src="https://github.com/Nyzrus/pocketSomme/blob/master/app/src/main/res/drawable/pocketSomme_Home_size.png" width="48">
-(https://github.com/Nyzrus/pocketSomme/blob/master/app/src/main/res/drawable/pocketSomme_Home_size.png)
-
+<img src="https://github.com/Nyzrus/pocketSomme/blob/master/app/src/main/res/drawable/pocketSomme_Home_size.png" width="150">
 The splash page is a typical click-through page to welcome the user and begin to define the style and functionality of the app itself, in this case through the minimal design elements. The user clicks on the centered image bringing him/her to the Search page, the main navigation Activity of the Android app.
 
 **Search Page**
